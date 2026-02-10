@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: FileUpload
+  datasource:
+    url: jdbc:mysql://localhost:3306/filedb
+    username: root
+    password: navraj
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+aws:
+  s3:
+    bucket-name:  my-file-upload-bucket-doc11
+    region: ap-south-1
+    access-key: XXXXXXXXXXXXX
+    secret-key: XXXXXXXXXXX
+
+
